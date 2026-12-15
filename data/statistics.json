@@ -1,0 +1,12 @@
+{
+  "servers": 1000,
+  "products": 100000,
+  "clients": 10000000,
+  "warehouses": 200,
+  "order_lines": 4000000000,
+  "products_per_client": 20,
+  "categories_per_product": 2,
+  "brands": 5000,
+  "apple_products": 50,
+  "order_dates": 365
+}

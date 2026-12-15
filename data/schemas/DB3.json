@@ -1,0 +1,212 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "Stock": {
+      "type": "object",
+      "properties": {
+        "IDP": {
+          "type": "integer"
+        },
+        "IDW": {
+          "type": "integer"
+        },
+        "quantity": {
+          "type": "integer"
+        },
+        "location": {
+          "type": "string"
+        },
+        "product": {
+          "type": "object",
+          "properties": {
+            "IDP": {
+              "type": "integer"
+            },
+            "name": {
+              "type": "string"
+            },
+            "price": {
+              "type": "object",
+              "properties": {
+                "amount": {
+                  "type": "number"
+                },
+                "currency": {
+                  "type": "string"
+                },
+                "VAT": {
+                  "type": "number"
+                }
+              },
+              "required": [
+                "amount",
+                "currency",
+                "VAT"
+              ]
+            },
+            "brand": {
+              "type": "string"
+            },
+            "description": {
+              "type": "string"
+            },
+            "image_url": {
+              "type": "string"
+            },
+            "categories": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1,
+              "maxItems": 5
+            },
+            "supplier": {
+              "type": "object",
+              "properties": {
+                "IDS": {
+                  "type": "integer"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "SIRET": {
+                  "type": "string"
+                },
+                "headOffice": {
+                  "type": "string"
+                },
+                "Revenue": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "IDS",
+                "name",
+                "SIRET",
+                "headOffice",
+                "Revenue"
+              ]
+            }
+          },
+          "required": [
+            "IDP",
+            "name",
+            "price",
+            "brand",
+            "description",
+            "image_url",
+            "categories",
+            "supplier"
+          ]
+        }
+      },
+      "required": [
+        "IDP",
+        "IDW",
+        "quantity",
+        "location",
+        "product"
+      ]
+    },
+    "Warehouse": {
+      "type": "object",
+      "properties": {
+        "IDW": {
+          "type": "integer"
+        },
+        "address": {
+          "type": "string"
+        },
+        "capacity": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "IDW",
+        "address",
+        "capacity"
+      ]
+    },
+    "OrderLine": {
+      "type": "object",
+      "properties": {
+        "IDC": {
+          "type": "integer"
+        },
+        "IDP": {
+          "type": "integer"
+        },
+        "date": {
+          "type": "string",
+          "format": "date"
+        },
+        "quantity": {
+          "type": "integer"
+        },
+        "deliveryDate": {
+          "type": "string",
+          "format": "date"
+        },
+        "comment": {
+          "type": "string"
+        },
+        "grade": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "IDC",
+        "IDP",
+        "date",
+        "quantity",
+        "deliveryDate",
+        "comment",
+        "grade"
+      ]
+    },
+    "Client": {
+      "type": "object",
+      "properties": {
+        "IDC": {
+          "type": "integer"
+        },
+        "ln": {
+          "type": "string"
+        },
+        "fn": {
+          "type": "string"
+        },
+        "address": {
+          "type": "string"
+        },
+        "nationality": {
+          "type": "string"
+        },
+        "birthDate": {
+          "type": "string",
+          "format": "date"
+        },
+        "email": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "IDC",
+        "ln",
+        "fn",
+        "address",
+        "nationality",
+        "birthDate",
+        "email"
+      ]
+    }
+  },
+  "required": [
+    "Stock",
+    "Warehouse",
+    "OrderLine",
+    "Client"
+  ]
+}

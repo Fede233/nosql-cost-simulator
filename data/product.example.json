@@ -1,0 +1,16 @@
+{
+  "IDP": 42,
+  "name": "Desk lamp",
+  "price": {"amount": 36.0, "currency": "EUR", "VAT": 0.2},
+  "brand": "Example Lighting",
+  "description": "Adjustable reading lamp with a wooden base.",
+  "image_url": "https://example.org/items/42.jpg",
+  "categories": ["Lighting", "Home office"],
+  "supplier": {
+    "IDS": 7,
+    "name": "Example Supplies",
+    "SIRET": "00000000000000",
+    "headOffice": "Paris",
+    "Revenue": 500000
+  }
+}

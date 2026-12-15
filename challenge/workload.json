@@ -1,0 +1,10 @@
+{
+  "runs_per_day": {"C1": 100000, "C2": 100},
+  "sharding": {
+    "Product": ["IDP"],
+    "Stock": ["IDW"],
+    "OrderLine": ["IDC"],
+    "Client": ["IDC"],
+    "Warehouse": ["IDW"]
+  }
+}
